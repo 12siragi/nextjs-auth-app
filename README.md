@@ -1,4 +1,5 @@
 # Next.js Authentication App
+<img width="980" height="449" alt="image" src="https://github.com/user-attachments/assets/d7a0441a-4779-42db-af83-6644f9d8fb77" />
 
 A Next.js application with Supabase authentication flow built using TypeScript and Tailwind CSS.
 
